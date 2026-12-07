@@ -2,6 +2,9 @@
 
 A Flutter calculator app for web and Android.
 
+The expression updates as you enter it. Tap the history icon to review
+calculations from the current session.
+
 ## Run locally in VS Code
 
 Install Flutter and the Flutter/Dart VS Code extensions, then open a terminal in
